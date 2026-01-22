@@ -1,0 +1,5 @@
+__pycache__/
+*.whl
+.venv/
+secrets.py
+output/

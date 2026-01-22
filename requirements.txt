@@ -1,0 +1,13 @@
+opencv-python
+mediapipe
+numpy<2
+Pillow
+gTTS
+moviepy
+insightface
+onnxruntime
+TTS
+pydub
+torch
+torchvision
+torchaudio
